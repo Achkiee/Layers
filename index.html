@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layers. Portfolio</title>
+  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-gray-100">
+
+  <div class="fixed top-0 left-0 w-full z-50 p-4 sm:p-6 md:p-8 pointer-events-none">
+    <header class="w-full max-w-[94rem] mx-auto px-4 sm:px-6 md:px-10 py-4 flex items-center justify-between rounded-full bg-neutral-950/[0.75] border border-white/[0.12] backdrop-blur-md shadow-2xl pointer-events-auto">
+      <nav class="hidden md:flex items-center gap-x-6 lg:gap-x-12 text-sm lg:text-base font-semibold tracking-wide">
+        <a href="#" class="text-gray-400 transition hover:text-white">Home</a>
+        <a href="#" class="text-gray-400 transition hover:text-white">About</a>
+        <a href="#" class="text-gray-400 transition hover:text-white">Services</a>
+      </nav>
+
+      <a href="#" class="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-white transition hover:opacity-80">
+        Layers<span class="text-[#00FF00] font-extrabold">.</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-x-6 lg:gap-x-12 text-sm lg:text-base font-semibold tracking-wide">
+        <a href="#" class="text-gray-400 transition hover:text-white">Works</a>
+        <a href="#" class="text-gray-400 transition hover:text-white">Articles</a>
+        <a href="#" class="text-gray-400 transition hover:text-white">Contact</a>
+      </nav>
+      
+      <button class="md:hidden flex flex-col gap-1.5 p-2 text-white">
+        <div class="w-6 h-0.5 bg-current"></div>
+        <div class="w-4 h-0.5 bg-current self-end"></div>
+      </button>
+    </header>
+  </div>
+
+  <main class="w-full relative px-4 sm:p-6 md:p-8 lg:p-12 xl:p-14">
+    
+    <section class="w-full min-h-screen flex flex-col justify-center items-center relative text-center">
+      <div id="hero-text" class="sticky top-[30vh] w-full max-w-[94rem] mx-auto z-10 hero-sticky-container">
+        <h1 class="fluid-hero-title font-bold tracking-tight leading-[1.05] sm:leading-[0.90] text-gray-100">
+          We Turn Ideas Into Reality,<br>
+          <span class="fluid-hero-sub font-serif-italic font-light block mt-1 sm:mt-2 text-gray-400">One Layer at a Time.</span>
+        </h1>
+      </div>
+      <div class="h-[60vh] w-full pointer-events-none"></div>
+    </section>
+
+    <section class="w-full min-h-screen flex items-center justify-center relative z-20 bg-black my-12">
+      <div class="w-full max-w-[54rem] mx-auto text-center px-4 scroll-item">
+        <span class="text-xs uppercase tracking-[0.25em] text-emerald-400 font-bold mb-6 block">// OUR MANIFESTO</span>
+        <h2 class="font-serif-regular text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-gray-100 font-normal tracking-tight leading-relaxed">
+          Great brands aren't built overnight, they're built in layers. We strip away the noise to design a presence impossible to ignore.
+        </h2>
+      </div>
+    </section>
+
+    <section class="w-full max-w-[94rem] mx-auto relative z-30 pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-40 md:gap-56 w-full">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 w-full items-center">
+          <div class="scroll-item relative w-full aspect-[4/3] sm:aspect-[14/10] rounded-xl md:rounded-2xl overflow-hidden bg-neutral-900/40 p-2 border border-white/[0.12] group hover:border-white/[0.25] transition duration-500">
+            <div class="w-full h-full rounded-lg md:rounded-xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1200&auto=format&fit=crop" alt="Core Workspace Color Swatches" class="w-full h-full object-cover opacity-90 transition duration-700 group-hover:scale-102">
+            </div>
+          </div>
+          <div class="flex flex-col justify-center py-4 md:py-0 md:pr-6 lg:pr-12">
+            <span class="scroll-item text-xs uppercase tracking-[0.2em] text-emerald-400 font-semibold mb-4 block">// 01 BRAND IDENTITY</span>
+            <h3 class="scroll-item text-3xl lg:text-4xl font-bold mb-5 text-white tracking-tight">Deep Architectural Foundations</h3>
+            <p class="scroll-item text-gray-400 leading-relaxed text-base lg:text-lg">We map out brand behaviors across interactive ecosystems to ensure consistency, clarity, and exceptional scalability on wide digital environments.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 w-full items-center">
+          <div class="flex flex-col justify-center py-4 md:py-0 md:pl-6 lg:pl-12 order-2 md:order-1">
+            <span class="scroll-item text-xs uppercase tracking-[0.2em] text-emerald-400 font-semibold mb-4 block">// 02 INTERACTIVE UTILITY</span>
+            <h3 class="scroll-item text-3xl lg:text-4xl font-bold mb-5 text-white tracking-tight">High Performance Solutions</h3>
+            <p class="scroll-item text-gray-400 leading-relaxed text-base lg:text-lg">Designing production-grade utility applications that elevate standard web interactions into cinematic storytelling milestones.</p>
+          </div>
+          <div class="scroll-item relative w-full aspect-[4/3] sm:aspect-[14/10] rounded-xl md:rounded-2xl overflow-hidden bg-neutral-900/40 p-2 border border-white/[0.12] group hover:border-white/[0.25] transition duration-500 order-1 md:order-2">
+            <div class="w-full h-full rounded-lg md:rounded-xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1617695744007-68ef55752789?q=80&w=1200&auto=format&fit=crop" alt="UI Matrix Book Exhibition" class="w-full h-full object-cover opacity-90 transition duration-700 group-hover:scale-102">
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 w-full items-center">
+          <div class="scroll-item relative w-full aspect-[4/3] sm:aspect-[14/10] rounded-xl md:rounded-2xl overflow-hidden bg-neutral-900/40 p-2 border border-white/[0.12] group hover:border-white/[0.25] transition duration-500">
+            <div class="w-full h-full rounded-lg md:rounded-xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1509343256512-d77a5cb3791b?q=80&w=1200&auto=format&fit=crop" alt="Identity Art Materials" class="w-full h-full object-cover opacity-90 transition duration-700 group-hover:scale-102">
+            </div>
+          </div>
+          <div class="flex flex-col justify-center py-4 md:py-0 md:pr-6 lg:pr-12">
+            <span class="scroll-item text-xs uppercase tracking-[0.2em] text-emerald-400 font-semibold mb-4 block">// 03 DESIGN EDITORIAL</span>
+            <h3 class="scroll-item text-3xl lg:text-4xl font-bold mb-5 text-white tracking-tight">The Perfect Canvas Systems</h3>
+            <p class="scroll-item text-gray-400 leading-relaxed text-base lg:text-lg">Stripping away digital clutter to emphasize pristine layout frameworks, functional color theory, and geometric print perfectionism.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="w-full flex flex-col justify-center items-center text-center pt-44 pb-12">
+        <h4 class="scroll-item font-serif-regular text-3xl md:text-5xl text-gray-200 font-normal tracking-tight max-w-xl mb-8">
+          Ready to build your brand layer?
+        </h4>
+        <div class="scroll-item">
+          <a href="#" class="inline-flex items-center gap-3 bg-white text-black px-8 py-4 rounded-full text-sm font-semibold hover:bg-gray-200 transition duration-300 shadow-xl group">
+            Start Your Project 
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      
+      // 1. Setup the IntersectionObserver for handling continuous fade-in/fade-out
+      const observerOptions = {
+        root: null,
+        rootMargin: "-8% 0px -8% 0px", // Triggers just before entering/leaving edge margins
+        threshold: 0.15
+      };
+
+      const scrollObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+          } else {
+            // Fades back out cleanly when you pass the element up or down
+            entry.target.classList.remove("is-visible");
+          }
+        });
+      }, observerOptions);
+
+      // Register all targeted media and typography elements
+      const targetElements = document.querySelectorAll(".scroll-item");
+      targetElements.forEach(el => scrollObserver.observe(el));
+
+      // 2. Continuous Realtime Scrubbing for the Sticky Hero Canvas
+      const heroText = document.getElementById("hero-text");
+      window.addEventListener("scroll", () => {
+        let scrollPos = window.scrollY;
+        let fadeThreshold = window.innerHeight * 0.5;
+
+        if (scrollPos <= fadeThreshold) {
+          let progress = scrollPos / fadeThreshold;
+          heroText.style.opacity = 1 - progress;
+          heroText.style.transform = `scale(${1 - (progress * 0.04)}) translateY(${-progress * 20}px)`;
+          heroText.style.filter = `blur(${progress * 6}px)`;
+        } else {
+          heroText.style.opacity = 0;
+        }
+      }, { passive: true });
+
+    });
+  </script>
+
+</body>
+</html>

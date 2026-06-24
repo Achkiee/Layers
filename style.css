@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
+  
+  --bg-deep-black: #000000;
+  --text-primary-white: #F3F4F6;
+  --text-muted-gray: #9CA3AF;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: var(--bg-deep-black);
+  color: var(--text-primary-white);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+.font-serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.font-serif-regular {
+  font-family: var(--font-serif);
+}
+
+/* Fluid Scalable Typography Rules */
+.fluid-hero-title {
+  font-size: clamp(2.5rem, 7vw + 1rem, 8.5rem);
+}
+
+.fluid-hero-sub {
+  font-size: clamp(3rem, 9vw + 1rem, 10.5rem);
+}
+
+/* --- CINEMATIC FADE IN/OUT TRANSITIONS --- */
+
+/* Base state for scroll elements (invisible and shifted slightly down) */
+.scroll-item {
+  opacity: 0;
+  transform: translateY(40px);
+  filter: blur(4px);
+  transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1), 
+              transform 0.9s cubic-bezier(0.25, 1, 0.5, 1), 
+              filter 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Active visible state when in center viewport */
+.scroll-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0px);
+}
+
+/* Hero Sticky Zoom out style */
+.hero-sticky-container {
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
